@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use ATTEST in your work, please cite it as below."
+title: "ATTEST: offline verifier for PACT agent payment trails"
+abstract: "An independent, dependency-free Go implementation that verifies PACT payment trails offline and fails closed."
+version: 0.1.0
+date-released: "2026-11-27"
+license: MIT
+repository-code: "https://github.com/Balanov/attest"
+type: software
+authors:
+  - family-names: Balanov
+    given-names: Anton
+keywords:
+  - agents
+  - agent-payments
+  - attestation
+  - verification
+  - go

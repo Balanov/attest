@@ -1,0 +1,32 @@
+# ATTEST
+
+> Offline verifier for PACT agent payment trails. One static Go binary, standard library only,
+> no network, fail-closed. MIT.
+
+## Use this when
+
+You hold a PACT trail and need to decide whether it is internally consistent and permitted before
+you act on it, log it, or pass it to an auditor.
+
+## Commands
+
+- `attest verify trail.json [--policy policy.json] [--json]`: verify one trail.
+- `attest vectors [--dir vectors]`: run the reference conformance vectors.
+
+Exit codes: 0 verified, 1 rejected, 2 usage error.
+
+## What it checks
+
+Digest integrity, chain continuity, consent binding, commit idempotency, receipt binding, amount
+and currency agreement, offer expiry, consent signature, and policy limits.
+
+## Key files
+
+- [internal/pact/canonical.go](internal/pact/canonical.go): the canonical encoding and digests.
+- [internal/pact/verify.go](internal/pact/verify.go): the rejection rules.
+- [vectors/](vectors): the reference vectors from the PACT repository.
+
+## Boundaries
+
+A verdict proves the record is consistent and permitted. It does not prove money moved, that a
+human approved anything, or that goods were delivered.
