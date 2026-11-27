@@ -1,4 +1,5 @@
 ﻿bin/
-attest
+/attest
+/attest.exe
 *.exe
 
