@@ -116,6 +116,9 @@ Do not use a `VERIFIED` verdict as evidence of a physical outcome.
 ## Related
 
 - [PACT](https://github.com/Balanov/pact) — the wire format, the reference CLI and the vectors.
+
+- [pact-conformance](https://github.com/Balanov/pact-conformance) — a GitHub Action that verifies a payment trail in CI and ships a badge.
+- [awesome-pact](https://github.com/Balanov/awesome-pact) — implementations, merchants, adapters and writing about verifiable agent payments. Add yours in one line.
 - [LATCH](https://github.com/Balanov/latch) — the same four-step shape for calls that move no money.
 - [verdict](https://github.com/Balanov/verdict) — semantic verification for agent tool calls.
 
