@@ -19,6 +19,8 @@ It is an independent implementation on purpose. A format with one implementation
 protocol. This one is the second, in a different language, and it agrees with the reference byte for
 byte on the canonical encoding.
 
+PACT here means Protocol for Agent-initiated Commerce Transactions - the format in [github.com/Balanov/pact](https://github.com/Balanov/pact), not the unrelated PACT by openpactprotocol.
+
 ## Run
 
 ```bash

@@ -22,6 +22,8 @@
 Это **независимая реализация** формата [PACT](https://github.com/Balanov/pact): без JavaScript,
 без рантайма, без сети, без аккаунта. Один бинарник, один файл, один ответ.
 
+PACT здесь — это Protocol for Agent-initiated Commerce Transactions, формат из [Balanov/pact](https://github.com/Balanov/pact), а не другой PACT от openpactprotocol.
+
 ## Запуск
 
 ```bash
