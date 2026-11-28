@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="docs/readme/hero.png" alt="ATTEST: read, recompute, chain, verdict - an offline verifier for PACT trails" width="100%">
+</div>
+
+<div align="center">
   <h1>ATTEST</h1>
   <p><strong>Offline verifier for PACT agent payment trails.</strong></p>
   <p>one static binary · zero dependencies · fail-closed · no network</p>
