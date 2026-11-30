@@ -95,6 +95,8 @@ details.
 - [priemka](https://github.com/Balanov/priemka) - acceptance gates for AI systems before production.
 - [held](https://github.com/Balanov/held) - held-out measurement for claimed AI and robot improvements.
 
+- [balanov.pro](https://balanov.pro/ai-agent-platform/) - the wider ecosystem: practical pages on AI agents, contracts and verification (in Russian).
+
 ## License
 
 MIT. See [LICENSE](LICENSE). Contributions: [CONTRIBUTING.md](CONTRIBUTING.md).
