@@ -12,6 +12,18 @@
   </p>
 </div>
 
+**The problem.** A payment trail is a claim until somebody checks it, and the checker is usually the same code that wrote it.
+
+**What you get.**
+
+- Reads a trail and answers VERIFIED, or names the exact reason it was rejected.
+- Offline: no network, no keys, one static binary, standard library only.
+- Runs the reference vectors unmodified - the same files the format publishes.
+- Independent of the reference implementation - a second opinion, not a copy.
+- Meant for CI: one exit code, no output parsing.
+- Agrees with the PACT schema and its rejection codes.
+
+
 A PACT trail is a claim: this quote was consented to, this commit happened once, this receipt
 settles it. `attest` checks the claim offline and answers with a verdict or a list of rejection
 codes.
